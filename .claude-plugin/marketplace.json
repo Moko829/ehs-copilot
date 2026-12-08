@@ -1,0 +1,15 @@
+{
+  "name": "ehs-copilot",
+  "owner": {
+    "name": "Molly Owens",
+    "url": "https://github.com/Moko829"
+  },
+  "description": "Free, open-source EHS tools for safety professionals and students.",
+  "plugins": [
+    {
+      "name": "ehs-copilot",
+      "source": "./",
+      "description": "Free, open-source EHS tools for safety professionals: OSHA recordability checks, incident investigations, and more on the way."
+    }
+  ]
+}
