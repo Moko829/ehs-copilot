@@ -9,7 +9,7 @@
     {
       "name": "ehs-copilot",
       "source": "./",
-      "description": "Free, open-source EHS tools for safety professionals: OSHA recordability checks, incident investigations, and more on the way."
+      "description": "Free, open-source EHS tools for safety professionals: OSHA recordability checks, incident investigations, JHAs, toolbox talks, inspection checklists, SDS summaries and injury rate calculations."
     }
   ]
 }

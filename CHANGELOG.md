@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.0 (December 2026)
+
+New tools:
+
+- **SDS summarizer** (`skills/sds-summary`)
+- **Rate calculator** (`skills/rate-calculator`), with a script for exact math and 2025 BLS benchmarks
+
+Also added test cases (`tests/batch-3-test-cases.md`), automated rate tests (`tests/test_rates.py`) and three example outputs.
+
 ## 0.2.0 (December 2026)
 
 New tools:
