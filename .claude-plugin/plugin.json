@@ -1,7 +1,7 @@
 {
   "name": "ehs-copilot",
-  "version": "0.1.0",
-  "description": "Free, open-source EHS tools for safety professionals: OSHA recordability checks, incident investigations, and more on the way.",
+  "version": "0.2.0",
+  "description": "Free, open-source EHS tools for safety professionals: OSHA recordability checks, incident investigations, JHAs, toolbox talks and inspection checklists.",
   "author": {
     "name": "Molly Owens",
     "url": "https://github.com/Moko829"
